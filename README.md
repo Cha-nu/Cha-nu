@@ -1,14 +1,14 @@
 <!-- Header -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:080e13,55:003f60,100:37a8ec&height=220&section=header&text=Cha-nu&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Game%20Designer%20%C2%B7%20Unreal%20C%2B%2B&descAlignY=60&descSize=20&animation=fadeIn" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e3f1fc,55:9fd3f5,100:37a8ec&height=220&section=header&text=Chanus&fontSize=72&fontColor=0b2a40&fontAlignY=38&desc=Game%20Designer%20%C2%B7%20Unreal%20C%2B%2B&descAlignY=60&descSize=20&animation=fadeIn" alt="Cha-nu" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:080e13,55:003f60,100:37a8ec&height=220&section=header&text=Cha-nu&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Game%20Developer%20%C2%B7%20Design%20%C3%97%20Code&descAlignY=60&descSize=20&animation=fadeIn" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e3f1fc,55:9fd3f5,100:37a8ec&height=220&section=header&text=Chanus&fontSize=72&fontColor=0b2a40&fontAlignY=38&desc=Game%20Developer%20%C2%B7%20Design%20%C3%97%20Code&descAlignY=60&descSize=20&animation=fadeIn" alt="Cha-nu" width="100%" />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://cha-nu.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=37A8EC&center=true&vCenter=true&width=620&lines=%EA%B5%AC%ED%98%84%EC%9D%84+%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94+%EA%B2%8C%EC%9E%84+%EA%B8%B0%ED%9A%8D%EC%9E%90;Unreal+Engine+5+%C2%B7+C%2B%2B+%C2%B7+GAS+%C2%B7+%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4;%EC%9D%98%EB%8F%84%EB%A5%BC+%EB%A7%8C%EB%93%A4+%EC%88%98+%EC%9E%88%EB%8A%94+%EC%82%AC%EC%96%91%EC%9C%BC%EB%A1%9C+%EC%94%81%EB%8B%88%EB%8B%A4" alt="소개 문구" />
+    <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3000&pause=800&color=37A8EC&center=true&vCenter=true&width=620&lines=%EA%B8%B0%ED%9A%8D%EA%B3%BC+%EA%B5%AC%ED%98%84+%EC%82%AC%EC%9D%B4%EB%A5%BC+%EC%98%A4%EA%B0%80%EB%8A%94+%EA%B2%8C%EC%9E%84+%EA%B0%9C%EB%B0%9C%EC%9E%90;%EC%9E%AC%EB%AF%B8%EB%A5%BC+%EC%84%A4%EA%B3%84%ED%95%98%EA%B3%A0%2C+%EC%A7%81%EC%A0%91+%EB%A7%8C%EB%93%A4%EC%96%B4+%ED%99%95%EC%9D%B8%ED%95%A9%EB%8B%88%EB%8B%A4;Unreal+Engine+5+%C2%B7+C%2B%2B+%C2%B7+GAS+%C2%B7+%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4" alt="소개 문구" />
   </a>
 </p>
 
@@ -21,12 +21,14 @@
 
 ## 🎮 대표 프로젝트
 
-| 프로젝트 | 한 줄 소개 | 기획 포인트 | 링크 |
-| --- | --- | --- | --- |
-| **증강 알까기** <sub>1인 · 진행 중</sub> | 알까기에 로그라이크 증강 드래프트를 얹은 2~4인 물리 대전 | 손맛·위험과 보상·판마다 다른 빌드, 증강 45종, 수치는 밸런스 시트로 관리 | [기획서](https://app.notion.com/p/jjanu/Project-A-1e671e0b51c880aab180ce48b48fbc33) · [GitHub](https://github.com/Cha-nu/ProjectA) |
-| **묘력만점 (MeowTractive)** <sub>5인</sub> | 고양이가 행인을 매료해 팬을 모으는 4인 경쟁 파티게임 | 같은 스킬이 대상에 따라 매료·공격으로 갈리는 이중 판정 | [GitHub](https://github.com/NBcampUnrealTrack/8th-Team9-CH4-Project) |
-| **ArcRaiders:Wasp** <sub>1인</sub> | 공격 드론으로 물자를 지키는 웨이브 디펜스 | 플레이어가 아닌 물자를 노리는 목표지향 적 AI | [GitHub](https://github.com/Cha-nu/ArcWasp) |
-| **Project:ARK** <sub>2인</sub> | 적 3종이 4초마다 밀려오는 TPS 서바이벌 | 근접·중거리·포격으로 역할을 나눈 적과 판정 방식별 무기 | [GitHub](https://github.com/Cha-nu/Project-Ark) |
+> 한 프로젝트 안에서 **무엇을 왜 만들지**(기획)와 **어떻게 만들지**(구현)를 함께 맡았습니다.
+
+| 프로젝트 | 🎯 기획 — 무엇을, 왜 | ⚙️ 구현 — 어떻게 |
+| :-- | :-- | :-- |
+| **증강 알까기**<br><sub>1인 · 2026.07 ~ 진행 중</sub><br>[기획서](https://app.notion.com/p/jjanu/Project-A-1e671e0b51c880aab180ce48b48fbc33) · [GitHub](https://github.com/Cha-nu/ProjectA) | 알까기 + 로그라이크 증강 드래프트<br>핵심 재미: 손맛 · 위험과 보상 · 판마다 다른 빌드<br>증강 45종 · 등급 가중치 드래프트 · 밸런스 시트로 수치 관리 | Actor 기반 GAS 증강 파이프라인<br>순차 · 동시 확정 · 실시간 턴 모드<br>Steam 온라인 · 호스트 마이그레이션 · 물리 예측 AI |
+| **묘력만점 MeowTractive**<br><sub>5인 · 2026.06 ~ 07</sub><br>[GitHub](https://github.com/NBcampUnrealTrack/8th-Team9-CH4-Project) | 고양이가 행인을 매료해 팬을 모으는 4인 경쟁<br>같은 스킬이 대상에 따라 매료 · 공격으로 갈림 | GAS 매료 · 전투 이중 판정<br>충전형 대시 · 하이브리드 쿨다운<br>Steam 세션 · CommonUI |
+| **ArcRaiders:Wasp**<br><sub>1인 · 2026.04</sub><br>[GitHub](https://github.com/Cha-nu/ArcWasp) | 드론으로 물자를 지키는 웨이브 디펜스<br>적이 플레이어가 아닌 물자를 노림 → 누구부터 막을지 판단 | 목표지향 적 AI<br>NavMesh 비행 추종 · 6DoF 비행 |
+| **Project:ARK**<br><sub>2인 · 2025.12</sub><br>[GitHub](https://github.com/Cha-nu/Project-Ark) | 근접 · 중거리 · 포격, 역할이 다른 적 3종<br>4초마다 밀려오는 웨이브와 무기 3종의 상성 | 판정 방식별 데미지 파이프라인<br>히트스캔 전환으로 터널링 해결 · 타격 프레임 판정 |
 
 ---
 
