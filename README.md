@@ -19,20 +19,20 @@
 
 ---
 
-## 🎮 대표 프로젝트
+## 대표 프로젝트
 
 > 한 프로젝트 안에서 **무엇을 왜 만들지**(기획)와 **어떻게 만들지**(구현)를 함께 맡았습니다.
 
-| 프로젝트 | 🎯 기획 — 무엇을, 왜 | ⚙️ 구현 — 어떻게 |
+| 프로젝트 | 기획 | 구현 |
 | :-- | :-- | :-- |
-| **증강 알까기**<br><sub>1인 · 2026.07 ~ 진행 중</sub><br>[기획서](https://app.notion.com/p/jjanu/Project-A-1e671e0b51c880aab180ce48b48fbc33) · [GitHub](https://github.com/Cha-nu/ProjectA) | 알까기 + 로그라이크 증강 드래프트<br>핵심 재미: 손맛 · 위험과 보상 · 판마다 다른 빌드<br>증강 45종 · 등급 가중치 드래프트 · 밸런스 시트로 수치 관리 | Actor 기반 GAS 증강 파이프라인<br>순차 · 동시 확정 · 실시간 턴 모드<br>Steam 온라인 · 호스트 마이그레이션 · 물리 예측 AI |
+| **증강 알까기**<br><sub>1인 · 2026.07 ~ 진행 중</sub> | 알까기 + 로그라이크 증강 드래프트<br>핵심 재미: 손맛 · 위험과 보상 · 판마다 다른 빌드<br>증강 45종 · 등급 가중치 드래프트 · 밸런스 시트로 수치 관리 | Actor 기반 GAS 증강 파이프라인<br>순차 · 동시 확정 · 실시간 턴 모드<br>Steam 온라인 · 호스트 마이그레이션 · 물리 예측 AI |
 | **묘력만점 MeowTractive**<br><sub>5인 · 2026.06 ~ 07</sub><br>[GitHub](https://github.com/NBcampUnrealTrack/8th-Team9-CH4-Project) | 고양이가 행인을 매료해 팬을 모으는 4인 경쟁<br>같은 스킬이 대상에 따라 매료 · 공격으로 갈림 | GAS 매료 · 전투 이중 판정<br>충전형 대시 · 하이브리드 쿨다운<br>Steam 세션 · CommonUI |
 | **ArcRaiders:Wasp**<br><sub>1인 · 2026.04</sub><br>[GitHub](https://github.com/Cha-nu/ArcWasp) | 드론으로 물자를 지키는 웨이브 디펜스<br>적이 플레이어가 아닌 물자를 노림 → 누구부터 막을지 판단 | 목표지향 적 AI<br>NavMesh 비행 추종 · 6DoF 비행 |
 | **Project:ARK**<br><sub>2인 · 2025.12</sub><br>[GitHub](https://github.com/Cha-nu/Project-Ark) | 근접 · 중거리 · 포격, 역할이 다른 적 3종<br>4초마다 밀려오는 웨이브와 무기 3종의 상성 | 판정 방식별 데미지 파이프라인<br>히트스캔 전환으로 터널링 해결 · 타격 프레임 판정 |
 
 ---
 
-## 🛠 기술 스택
+## 기술 스택
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=unreal,cpp,unity,cs,godot,blender,git,github&perline=8" alt="Game & Tools" />
@@ -46,11 +46,11 @@
 | 멀티플레이 | Online Subsystem · Seamless Travel · Host Migration |
 | 그 밖의 엔진 · 툴 | Unity · C# · Godot · Blender |
 
-<sub>🔧 그 밖의 경험 — Spring · Java · AWS · MySQL (웹 백엔드 프로젝트), C, Python</sub>
+<sub>그 밖의 경험 — Spring · Java · AWS · MySQL (웹 백엔드 프로젝트), C, Python</sub>
 
 ---
 
-## 📊 깃허브 요약
+## 깃허브 요약
 
 <p align="center">
   <picture>
