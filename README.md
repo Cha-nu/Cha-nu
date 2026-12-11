@@ -26,6 +26,7 @@
 | 프로젝트 | 기획 | 구현 |
 | :-- | :-- | :-- |
 | **증강 알까기**<br><sub>1인 · 2026.07 ~ 진행 중</sub> | 알까기 + 로그라이크 증강 드래프트<br>핵심 재미: 손맛 · 위험과 보상 · 판마다 다른 빌드<br>증강 45종 · 등급 가중치 드래프트 · 밸런스 시트로 수치 관리 | Actor 기반 GAS 증강 파이프라인<br>순차 · 동시 확정 · 실시간 턴 모드<br>Steam 온라인 · 호스트 마이그레이션 · 물리 예측 AI |
+| **Morse Diver**<br><sub>1인 · 2026.11 ~ 진행 중</sub><br>[itch.io](https://chanus.itch.io/morse-diver) | 모스 부호로 공습 · 포격을 부르는 2.5D 쿼터뷰 슈터<br>들키면 무전병이 증원을 부름 → 잠입할지 지원요청으로 버틸지 선택<br>작전 15개(보스전 3) · 골드로 무기 구매 · 진급하며 무기 진화 | Godot 4 · GDScript<br>격자 고리 탐색 자동 조준<br>웹 내보내기 · 소리 합성 방식 교체 · 그래픽 품질 옵션 |
 | **묘력만점 MeowTractive**<br><sub>5인 · 2026.06 ~ 07</sub><br>[GitHub](https://github.com/NBcampUnrealTrack/8th-Team9-CH4-Project) | 고양이가 행인을 매료해 팬을 모으는 4인 경쟁<br>같은 스킬이 대상에 따라 매료 · 공격으로 갈림 | GAS 매료 · 전투 이중 판정<br>충전형 대시 · 하이브리드 쿨다운<br>Steam 세션 · CommonUI |
 | **ArcRaiders:Wasp**<br><sub>1인 · 2026.04</sub><br>[GitHub](https://github.com/Cha-nu/ArcWasp) | 드론으로 물자를 지키는 웨이브 디펜스<br>적이 플레이어가 아닌 물자를 노림 → 누구부터 막을지 판단 | 목표지향 적 AI<br>NavMesh 비행 추종 · 6DoF 비행 |
 | **Project:ARK**<br><sub>2인 · 2025.12</sub><br>[GitHub](https://github.com/Cha-nu/Project-Ark) | 근접 · 중거리 · 포격, 역할이 다른 적 3종<br>4초마다 밀려오는 웨이브와 무기 3종의 상성 | 판정 방식별 데미지 파이프라인<br>히트스캔 전환으로 터널링 해결 · 타격 프레임 판정 |
